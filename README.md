@@ -1,5 +1,8 @@
 # Nvidia H100 Yapay Zeka Altyapısı Araştırması
 
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 Bu depo, modern Büyük Dil Modellerinin (LLM) Nvidia H100 Tensor Core GPU ihtiyaçlarını, bu modellerin eğitim/çıkarım süreçlerini, küresel H100 tedarik zincirini, gelişmiş yazılım optimizasyonlarını ve veri merkezi altyapı gereksinimlerini analiz etmek amacıyla oluşturulmuş kapsamlı bir araştırma kütüphanesidir.
 
 ---
